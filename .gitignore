@@ -1,0 +1,22 @@
+# Godot 4.x generated files
+.godot/
+*.import
+*.translation
+*.tmp
+
+# Exports and local builds
+build/
+exports/
+android/build/
+*.apk
+*.aab
+
+# Local tools and IDE files
+tools/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
